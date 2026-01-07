@@ -9,7 +9,7 @@ import joblib
 # 1. CONNECT TO DB
 # ==========================================
 # 🔴 UPDATE PASSWORD HERE TOO
-DB_PASSWORD = '12345' 
+DB_PASSWORD = 'POSTGRESQL341' 
 connection_str = f"postgresql+psycopg2://postgres:{DB_PASSWORD}@localhost:5432/churn_db"
 engine = create_engine(connection_str)
 
